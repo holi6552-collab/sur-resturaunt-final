@@ -627,3 +627,18 @@ footer a:hover {
     }
 }
 
+/* Full-width homepage hero */
+.home-main {
+    max-width: 100%;
+    padding: 0;
+}
+
+.hero {
+    width: 100%;
+}
+
+.hero img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
